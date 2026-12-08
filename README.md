@@ -2,6 +2,6 @@
 
 RPG de cartas para Android em beta. Monte a equipe, evolua seus heróis e dispute a Arena com uma formação de defesa.
 
-[Site do Arcana](https://leovpi.github.io/arcana-rpg/) · [Baixar beta 0.75.0](https://github.com/LeoVPI/arcana-rpg/releases/download/v0.75.0-beta/RPGCartas-0.75.0-beta.apk)
+[Site do Arcana](https://leovpi.github.io/arcana-rpg/) · [Baixar beta 0.76.0](https://github.com/LeoVPI/arcana-rpg/releases/download/v0.76.0-beta/RPGCartas-0.76.0-beta.apk)
 
-SHA-256 do APK: `99bd46d640617011e728804d8138d21756aefa30b13711d2f05ffe693f19ff4a`
+SHA-256 do APK: `d6db1e7cf5b957df214ff381af7b8adf45bc01822a5bb2737fef252ba6ce573e`
