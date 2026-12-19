@@ -1,7 +1,7 @@
-# Arcana RPG
+# ORVITRY · A CONVERGÊNCIA DOS MUNDOS
 
 RPG de cartas para Android em beta. Monte a equipe, evolua seus heróis e dispute a Arena com uma formação de defesa.
 
-[Site do Arcana](https://leovpi.github.io/arcana-rpg/) · [Baixar beta 0.84.0](https://github.com/LeoVPI/arcana-rpg/releases/download/v0.84.0-beta/RPGCartas-0.84.0-beta.apk)
+[Site do ORVITRY](https://leovpi.github.io/arcana-rpg/) · [Baixar beta 0.85.0](https://github.com/LeoVPI/arcana-rpg/releases/download/v0.85.0-beta/ORVITRY-0.85.0-beta.apk)
 
-SHA-256 do APK: `f4f340cf84e0e9efcbd96d066a5933cb819605f4bd0c189e422ea4e36eafe8d0`
+SHA-256 do APK: `ce0f27b908dd24c1609afaad891a290be085436a16e99cb3a1cc19967e4110c9`
