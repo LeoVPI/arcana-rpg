@@ -1,40 +1,93 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Instrument+Sans:wght@400;500;600;700&display=swap');
-:root{color-scheme:dark;--ink:#101a24;--gold:#edc688;--paper:#f9efdc;--muted:#bac7cb;--line:#7b644a;--title:Cinzel,Georgia,serif}
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Instrument+Sans:wght@400;600;700&display=swap');
+:root{color-scheme:dark;--gold:#f6ce87;--line:#e9c99142;--serif:Cinzel,Georgia,serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:var(--paper);font:1rem/1.6 "Instrument Sans",system-ui,sans-serif}
-a{color:inherit}a:focus-visible{outline:3px solid white;outline-offset:5px}
-img{display:block;width:100%}
+body{margin:0;background:#090f20;color:#fdf5da;font:1.06rem/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--gold)}
+:focus-visible{outline:3px solid #8cdfff;outline-offset:4px}
 h1,h2,h3,p,figure{margin:0}
-h1,h2,h3,.brand{font-family:var(--title)}
-p{color:var(--muted)}
-.top,.inner{width:min(100% - 3rem,70rem);margin-inline:auto}
-.top{display:flex;align-items:center;justify-content:space-between;min-height:4.5rem}
-.top a{text-decoration:none}
-nav{display:flex;gap:1.6rem}
-.brand{color:var(--gold);font-weight:800;letter-spacing:.08em}
-.hero{min-height:36rem;display:grid;align-items:center;background:linear-gradient(90deg,#101a24fa 8%,#101a24e6 32%,#101a2460 63%,#101a2416),linear-gradient(0deg,#101a24,transparent 32%),url('art/santuario.webp') center 47%/cover;border-top:1px solid #ffffff22}
-.intro{padding-block:4rem 5rem}
-.intro>p{max-width:37ch}
-.eyebrow{font-size:.85rem;letter-spacing:.16em;font-weight:700;color:var(--gold)}
-h1{font-size:clamp(2.5rem,14vw,8.5rem);line-height:1.14;color:#ffe2a5;text-shadow:0 .08em .22em #0009}
-.lead{color:var(--paper);font-size:clamp(1.25rem,3vw,1.8rem);font-weight:600;margin-bottom:.65rem}
-.button{display:inline-flex;justify-content:center;padding:.85rem 1.35rem;background:var(--gold);border:1px solid #ffdfaa;border-radius:.55rem;color:#27201a;font-weight:700;text-decoration:none;box-shadow:0 .3rem 0 #795833}
-.button:hover{background:#ffdaa0}
-.intro .button{margin-top:1.65rem}
-.meta{margin-top:.9rem;font-size:.9rem}
-h2{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.2;margin:.45rem 0 .85rem}
-.roster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:3rem;align-items:center;padding-block:3rem}
-.cards,.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-figure{border:1px solid var(--line);border-radius:.6rem;overflow:hidden;background:#192a39}
-figure img{aspect-ratio:2/3;object-fit:cover;object-position:center top}
-figcaption{padding:.6rem;font-weight:700}figcaption span{display:block;font-size:.84rem;color:var(--gold);font-weight:500}
-.modes{padding-block:1rem 3rem}
-article{padding:1rem 1.1rem;border-top:1px solid var(--line);background:#152430}
-h3{color:var(--gold);font-size:1.06rem;margin-bottom:.55rem}
-.install{padding:1.6rem 2rem;border:1px solid var(--line);border-radius:.75rem;background:#192a39;display:flex;justify-content:space-between;align-items:center;gap:1.5rem}
-.install .button{flex-shrink:0}
-footer{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-block:2rem;color:var(--muted)}
-@media(max-width:750px){.roster{grid-template-columns:1fr;gap:1.5rem}.hero{background-image:linear-gradient(90deg,#101a24ee 1%,#101a2475),linear-gradient(0deg,#101a24,transparent 70%),url('art/santuario.webp')}.modes{grid-template-columns:1fr}.install{align-items:flex-start;flex-direction:column}.cards{gap:.55rem}}
-@media(max-width:380px){.top,.inner{width:calc(100% - 2rem)}.install{padding:1.2rem}.top nav{gap:1rem}}
-
-.intro .lead{font-family:var(--title);font-size:clamp(.86rem,3.6vw,1.65rem);letter-spacing:.055em;margin:.3rem 0 1.4rem;color:#ffebc6}
+.wrap{width:min(90%,1150px);margin:auto}
+svg{width:23px;height:23px}
+header{background:#090e1dec;border-bottom:1px solid var(--line)}
+.bar,nav,.brand,.actions,footer,.gold,.watch,.flourish{display:flex;align-items:center}
+.bar,footer{justify-content:space-between}
+.bar{height:76px;font-size:.95rem}
+.brand{font:800 1.28rem var(--serif);letter-spacing:.1em;color:var(--gold);gap:10px}
+.brand svg{width:35px;height:35px}
+nav{gap:3rem}
+.small,.watch,.gold{border:1px solid #e7be75ad;border-radius:7px;font-weight:700}
+.small{padding:7px 22px;color:var(--gold)}
+#jogo{background:linear-gradient(0deg,#090f20,transparent 32%),linear-gradient(90deg,#050b20e0 2%,#0c15309e 46%,#080d2012 80%),url(art/lua.webp) center 38%/cover}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;align-content:center;min-height:clamp(620px,77vh,850px);padding:65px 0 88px;text-align:center}
+.logo{align-self:end;min-width:0}
+.flourish{justify-content:center;gap:10px}
+.flourish svg{width:55px;height:55px;color:#ffdc8b;filter:drop-shadow(0 0 10px #ffb34280)}
+.flourish:before,.flourish:after{content:"";width:24%;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.flourish:after{transform:rotate(180deg)}
+h1{font:800 clamp(4rem,8.6vw,7rem)/1.12 var(--serif);letter-spacing:-.044em;background:linear-gradient(#fffdf0 15%,#ffe5a3 45%,#d69848 68%,#ffecae 84%);background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #663e24) drop-shadow(0 6px 12px #04071f)}
+.sub{font:600 clamp(.94rem,1.6vw,1.32rem)/1.5 var(--serif);letter-spacing:.14em;color:#ffe8b2;text-shadow:0 2px 4px #000}
+.intro{align-self:start}
+.intro p{max-width:43ch;margin:24px auto 29px;text-shadow:0 2px 4px black;color:#eef0ff;font-size:1.14rem}
+.actions{gap:14px;justify-content:center}
+.gold,.watch{display:inline-flex;justify-content:center;gap:11px;padding:14px 25px;transition:transform .2s}
+.gold{color:#241606;background:linear-gradient(#ffe7a2,#e8ac50);border-color:#fff2cc;box-shadow:0 3px 0 #965629,0 6px 27px #eaaa3f33}
+.gold:hover,.watch:hover{transform:translateY(-3px)}
+.gold:hover{color:#492819}
+.watch{background:#0b122add}
+.watch b{font-size:.83em;color:var(--gold)}
+small,figcaption,footer{color:#b7c3da;font-size:.87rem}
+small{display:block;margin-top:17px}
+.deck{grid-column:2;grid-row:1/3;align-self:center;min-width:0}
+.fan{position:relative;aspect-ratio:1.25}
+.fan button{position:absolute;left:29%;top:9%;width:42%;aspect-ratio:2/3;padding:0;overflow:hidden;border-radius:6%;background:#0b1021;border:2px solid #ffe1a3;box-shadow:0 12px 28px #030615aa,0 0 0 4px #553720;transition:transform .4s,filter .35s;cursor:pointer}
+.fan button:after{content:"";position:absolute;inset:6px;border:1px solid #ffdb87a6;border-radius:5%;background:linear-gradient(transparent 70%,#080916ec)}
+.fan img{height:100%;width:100%;position:absolute;inset:0;object-fit:cover}
+.fan span{position:absolute;bottom:6%;left:0;right:0;z-index:1;color:#ffeab4;font:800 clamp(1rem,1.8vw,1.5rem) var(--serif);text-shadow:0 2px 3px black}
+[data-pos=left]{transform:translate(-55%,11%) rotate(-14deg)}
+[data-pos=right]{transform:translate(55%,11%) rotate(14deg)}
+[data-pos=center]{z-index:2;transform:translateY(-4%);filter:drop-shadow(0 0 15px #f3bd5d7a)}
+[aria-pressed=false] span{visibility:hidden}
+.fan button:hover{filter:brightness(1.14)}
+#skill{margin-top:24px;color:#ffe2a6;font:600 .95rem var(--serif);letter-spacing:.05em;text-shadow:0 2px 4px black}
+.play{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:70px 6%;gap:7%;border-block:1px solid var(--line);background:radial-gradient(ellipse at 73% 45%,#25335b,transparent 52%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.19em;font-weight:bold;font-size:.79rem;color:var(--gold)}
+i{margin:0 .6rem}
+h2{font:600 clamp(1.7rem,3.5vw,3rem)/1.15 var(--serif);margin:14px 0 24px}
+.copy p:not(.eyebrow),details p,#beta p:not(.eyebrow){color:#c4cce1}
+h3,summary{font-size:1.16rem;color:#ffe0a0}
+h3{margin:22px 0 5px}
+figure{text-align:center}
+video{display:block;margin:0 auto 15px;width:min(100%,298px);aspect-ratio:1/2;border:2px solid #deb47b;box-shadow:0 0 0 6px #101529,0 0 0 7px #987555;border-radius:14px;background:#0d1427}
+#guia{max-width:900px;padding:80px 0}
+details{border-bottom:1px solid var(--line)}
+summary{padding:18px 0;cursor:pointer;font-weight:600}
+details p{padding-bottom:22px}
+#beta{padding:74px 0;text-align:center;background:linear-gradient(#050c21eb,#080e21b8),url(art/santuario.webp) center 35%/cover}
+#beta p{max-width:50ch;margin:auto}
+#beta a{margin-top:26px}
+footer{padding:25px 0;gap:10px;flex-wrap:wrap}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column;align-items:center;padding:35px 0 55px}
+#jogo{background:linear-gradient(#070d22c9,transparent 45%,#090f20 96%),url(art/lua.webp) center/cover}
+.logo,.intro{align-self:center}
+h1{font-size:min(16.5vw,6rem)}
+.sub{font-size:clamp(.76rem,3.1vw,1.1rem);letter-spacing:.08em}
+.deck{width:min(85vw,400px);margin-top:19px}
+#skill{font-size:.8rem;margin-top:18px}
+.intro p{font-size:1rem;margin:16px auto 20px}
+.play{padding:52px 0;gap:35px}
+nav{gap:1rem}}
+@media(max-width:680px){
+.bar{height:60px}.brand{font-size:1rem;gap:5px}.brand svg{width:26px}
+nav a:not([href="#gameplay"]),.small{display:none}
+.flourish svg{width:34px;height:34px}
+.hero{min-height:0;padding-top:22px}
+.actions{gap:9px}
+.gold,.watch{font-size:.94rem;padding:12px 14px;gap:6px}
+.gold svg{width:19px}
+.play{display:flex;flex-direction:column}
+.copy{display:contents}.copy>h2{margin:-23px 0}.modes{order:4}
+figure{width:94%}
+#guia{padding:52px 0}}
+@media(max-width:370px){.actions{flex-wrap:wrap}.actions a{font-size:.85rem;padding:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

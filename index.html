@@ -3,23 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ORVITRY é um RPG de cartas para Android. Monte sua equipe, evolua seus heróis e enfrente a Arena.">
-<meta name="theme-color" content="#101a24">
-<title>ORVITRY · A CONVERGÊNCIA DOS MUNDOS</title>
-<link rel="stylesheet" href="style.css?v=85">
+<title>ORVITRY · A Convergência dos Mundos</title>
+<meta name="description" content="Assista a uma batalha da Arena de ORVITRY, conheça os heróis e baixe a beta do RPG de cartas para Android.">
+<meta name="theme-color" content="#090f20">
+<link rel="stylesheet" href="style.css?v=85b">
 </head>
 <body>
-<header class="top"><a class="brand" href="#" aria-label="ORVITRY, início">✦ ORVITRY</a><nav aria-label="Navegação"><a href="#jogo">O jogo</a><a href="#beta">Jogar</a></nav></header>
-<main>
-<section class="hero" aria-labelledby="title">
-<div class="inner intro"><p class="eyebrow">RPG DE CARTAS PARA ANDROID</p><h1 id="title">ORVITRY</h1><p class="lead">A CONVERGÊNCIA DOS MUNDOS</p><p>Reúna heróis de quatro classes e encontre a formação certa para enfrentar jornadas, monstros e as defesas de outros jogadores.</p>
-<a class="button" href="https://github.com/LeoVPI/arcana-rpg/releases/download/v0.85.0-beta/ORVITRY-0.85.0-beta.apk">Baixar APK para Android</a><p class="meta">Beta 0.85.0 · 267 MB</p><p class="meta">Já joga Arcana? Instale o ORVITRY por cima da versão anterior, sem desinstalar.</p></div>
-</section>
-<section class="inner" aria-labelledby="cristais" style="padding-block:2rem">
-<p class="eyebrow">NOVIDADE · BETA 0.85.0</p>
-<h2>Arcana agora é ORVITRY</h2><p>Seus heróis, sua equipe e sua conta continuam com você. Entre com o mesmo e-mail que usava no Arcana.</p><h2>Recuperação do progresso</h2><p>Ao entrar, o jogo confere se os dados de heróis, campanha e formação estão completos. Se faltar um arquivo e houver uma cópia confirmada na nuvem, o ORVITRY recupera o progresso antes de sincronizar.</p><h2>Um SSR em até dez invocações</h2><p>Use um Token Prata ou 250 de ouro. A chance começa em 3% e aumenta a cada tentativa até sair um SSR. Veja as taxas de cada herói e invoque um ou dez de uma vez. No Token Ouro, os oito sorteios extras agora também podem trazer heróis SSR.</p><h2>Amigos, Chat global e Arena</h2><p>Encontre jogadores em Amigos, envie energia e converse no Chat global com horário nas mensagens. Na Arena, salve a equipe e ataque no mesmo passo. Eventos e Trocas ganharam novas ilustrações.</p><h2 id="cristais">Cristais, nível por nível</h2>
-<p>Compare o total do lote antes de combinar cristais livres. Ao substituir um cristal, confira o que muda nos atributos do herói. Na Mochila, abra Cristais e toque em “Ver os níveis dos cristais”. Os pontos aparecem em dourado e o bônus de combate fica logo abaixo. O cristal de Vida mantém os valores anteriores.</p>
-<details><summary style="cursor:pointer;color:#ffdb76;padding-block:1rem">Ver pontos por cristal</summary>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="star" viewBox="0 0 60 60"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="30" cy="30" r="20"/><path d="M13 13 47 47M13 47 47 13"/></g><path fill="currentColor" d="M30 0 36 24 60 30 36 36 30 60 24 36 0 30 24 24Z"/><path fill="#fff9cf" d="m30 15 3 12 12 3-12 3-3 12-3-12-12-3 12-3Z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</defs></svg>
+<header><div class="wrap bar"><a class="brand" href="#inicio"><svg><use href="#star"/></svg>ORVITRY</a><nav><a href="#jogo">Heróis</a><a href="#gameplay">Gameplay</a><a href="#guia">Guia</a></nav><a class="small" href="#beta">Baixar jogo</a></div></header>
+<main id="inicio">
+<section id="jogo"><div class="wrap hero">
+<div class="logo"><div class="flourish"><svg><use href="#star"/></svg></div>
+<h1>ORVITRY</h1><p class="sub">A CONVERGÊNCIA DOS MUNDOS</p></div>
+<div class="deck">
+<div class="fan">
+<button data-pos="left" aria-pressed="false" data-info="Defensor · Ruptura do Bastião" aria-label="Aegis, Defensor"><img src="art/aegis.webp" alt=""><span>Aegis</span></button>
+<button data-pos="center" aria-pressed="true" data-info="Atacante · Três Estocadas" aria-label="Lyra, Atacante"><img src="art/lyra.webp" alt=""><span>Lyra</span></button>
+<button data-pos="right" aria-pressed="false" data-info="Cura · Novo Amanhecer" aria-label="Serena, Cura"><img src="art/serena.webp" alt=""><span>Serena</span></button>
+</div><div id="skill" aria-live="polite">Atacante · Três Estocadas</div></div>
+<div class="intro"><p>Escolha cinco heróis, combine habilidades e dispute a Arena neste RPG de cartas para Android.</p>
+<div class="actions"><a class="gold" href="https://github.com/LeoVPI/arcana-rpg/releases/download/v0.85.0-beta/ORVITRY-0.85.0-beta.apk"><svg><use href="#download"/></svg>Baixar APK</a><a class="watch" href="#gameplay"><b>▶</b> Ver gameplay</a></div>
+<small>Android · Beta 0.85.0 · 267 MB</small></div>
+</div></section>
+<section class="wrap play" id="gameplay"><div class="copy"><p class="eyebrow">Gameplay <i>✦</i> Arena PvP</p>
+<h2>Dentro da Arena</h2>
+<p>Veja como as duas fileiras se enfrentam. Acompanhe as barras de vida e veja o dano de um especial que atinge vários heróis de uma vez.</p>
+<div class="modes"><h3>Como montar sua equipe</h3><p>Deixe os defensores na frente. Na retaguarda, combine atacantes, curandeiros e heróis de equilíbrio.</p>
+<h3>Quem você enfrenta?</h3><p>Na Arena, você desafia a defesa que outro jogador salvou. Sua própria equipe também pode defender sua posição enquanto você está offline.</p></div></div>
+<figure><video controls playsinline preload="none" aria-label="Trecho de batalha da Arena sem áudio" poster="art/arena.webp" src="art/arena.mp4"></video>
+<figcaption>Partida de teste · 20 segundos · Sem áudio</figcaption></figure></section>
+<section id="guia" class="wrap"><p class="eyebrow">Guia do jogador</p><h2>Além da Arena</h2>
+<details><summary>Jornadas, Chefes e Torre</summary><p>Complete três combates seguidos para receber o prêmio da Jornada. Contra os Chefes, proteja toda a equipe dos especiais. Na Torre, conquiste cada andar e ganhe fragmentos extras a cada dez andares concluídos.</p></details>
+<details><summary>Invocações e heróis SSR</summary><p>Use um Token Prata ou 250 de ouro por tentativa. A chance de SSR começa em 3% e aumenta até você conseguir um SSR em até dez invocações. No Token Ouro, os oito sorteios extras também podem trazer heróis SSR.</p></details>
+<details id="cristais"><summary>Cristais por nível</summary><p>Em Mochila, abra Cristais e toque em “Ver os níveis dos cristais”. Confira os pontos em dourado e o bônus de combate logo abaixo.</p>
 <table aria-label="Pontos de cada cristal por nível" style="width:100%;max-width:46rem;background:#102037;text-align:center;font-size:clamp(.72rem,3vw,1rem);line-height:1.7;font-variant-numeric:tabular-nums">
 <thead><tr><th>Nível</th><th>Proteção e<br>Penetração</th><th>Crítico e<br>Durabilidade</th><th>Evasão e<br>Precisão</th></tr></thead>
 <tbody style="color:#ffdb76">
@@ -33,22 +52,19 @@
 <tr style="background:#192f47"><th scope="row">8</th><td>1.441</td><td>1.801</td><td>1.879</td></tr>
 <tr><th scope="row">9</th><td>3.026</td><td>3.782</td><td>3.945</td></tr>
 <tr style="background:#192f47"><th scope="row">10</th><td>6.354</td><td>7.943</td><td>8.285</td></tr>
-</tbody></table></details>
-</section>
-<section class="inner roster" id="jogo">
-<div><p class="eyebrow">SUA EQUIPE</p><h2>Cada posição muda a batalha</h2><p>Proteja a retaguarda com defensores, mantenha a equipe de pé com curandeiros e combine atacantes e heróis de equilíbrio para abrir espaço na formação rival.</p></div>
-<div class="cards">
-<figure><img src="art/lyra.webp" loading="lazy" alt="Lyra, espadachim ruiva empunhando uma lâmina"><figcaption>Lyra <span>Atacante</span></figcaption></figure>
-<figure><img src="art/aegis.webp" loading="lazy" alt="Aegis, cavaleiro de armadura e escudo"><figcaption>Aegis <span>Defensor</span></figcaption></figure>
-<figure><img src="art/serena.webp" loading="lazy" alt="Serena, curandeira cercada de luz verde"><figcaption>Serena <span>Cura</span></figcaption></figure>
-</div>
-</section>
-<section class="inner modes" aria-label="Modos de jogo">
-<article><h3>Jornadas</h3><p>Avance pela campanha, enfrente a Elite e reúna materiais para equipar e evoluir suas cartas.</p></article>
-<article><h3>Arena</h3><p>Desafie a defesa de outros jogadores e deixe sua própria formação pronta para lutar enquanto você estiver offline.</p></article>
-<article><h3>Chefes e Torre</h3><p>Enfrente especiais que atingem a equipe inteira e teste novas composições a cada andar da Torre.</p></article>
-</section>
-<section class="inner install" id="beta"><div><p class="eyebrow">BETA PARA ANDROID</p><h2>Entre no ORVITRY</h2><p>Baixe o APK no celular, abra o arquivo e instale. Depois, crie uma conta no jogo com e-mail e senha para salvar seu progresso.</p></div><a class="button" href="https://github.com/LeoVPI/arcana-rpg/releases/download/v0.85.0-beta/ORVITRY-0.85.0-beta.apk">Baixar APK para Android</a></section>
-</main><footer class="inner"><span>ORVITRY · Beta 0.85.0</span><a href="https://github.com/LeoVPI/arcana-rpg/releases/tag/v0.85.0-beta">Versão no GitHub</a></footer>
-</body>
-</html>
+</tbody></table>
+</details>
+<details><summary>Amigos e progresso da conta</summary><p>Adicione amigos, envie energia e converse pelo chat global. Entre com o mesmo e-mail para recuperar seu progresso sincronizado ao trocar de aparelho.</p></details></section>
+<section id="beta"><div class="wrap"><p class="eyebrow">Beta para Android</p><h2>Entre em ORVITRY</h2><p>Já jogava Arcana? Instale a atualização por cima da versão anterior, sem desinstalar. Entre com sua conta de sempre.</p><a class="gold" href="https://github.com/LeoVPI/arcana-rpg/releases/download/v0.85.0-beta/ORVITRY-0.85.0-beta.apk"><svg><use href="#download"/></svg>Baixar APK para Android</a></div></section>
+</main><footer class="wrap"><span>ORVITRY · Beta 0.85.0</span><a href="https://github.com/LeoVPI/arcana-rpg/releases/tag/v0.85.0-beta">Versão no GitHub ↗</a></footer>
+<script>
+const cards = document.querySelectorAll('.fan button');
+for (const card of cards) card.onclick = () => {
+ const active = document.querySelector('[data-pos="center"]');
+ active.dataset.pos = card.dataset.pos;
+ active.setAttribute('aria-pressed','false');
+ card.dataset.pos = 'center';
+ card.setAttribute('aria-pressed','true');
+ document.querySelector('#skill').textContent = card.dataset.info;
+};
+</script></body></html>
